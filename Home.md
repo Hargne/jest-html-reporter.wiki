@@ -10,4 +10,3 @@
 ## Resources
 * [Installation and Usage](installation-and-usage)
 * [Configuration](configuration)
-* [Template Styling](template-styling)
