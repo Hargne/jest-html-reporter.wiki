@@ -18,7 +18,7 @@ If this setting is set to true, this will output the detailed failure message fo
 
 The path to a file containing CSS styles that will override the default styling of the report. The plugin will search for the file from the root directory, therefore there is no need to prepend the string with ./ or ../
 
-Please read the [Template Styling](template-styling) section for more information on how you can style your report.
+Have a look at [./src/style.js](https://github.com/Hargne/jest-html-reporter/blob/master/src/style.js) for a reference to the IDs and classes available for styling.
 
 ### Example configuration (package.json)
 ```JSON
