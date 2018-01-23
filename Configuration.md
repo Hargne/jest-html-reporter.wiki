@@ -1,6 +1,5 @@
 ## Configuration in package.json
 
-
 | Property | Type | Description | Default
 |--|--|--|--|
 | `pageTitle` | `STRING` | The title of the document. This string will also be outputted on the top of the page. | `"Test Suite"`
@@ -23,10 +22,22 @@ The plugin will search for the file from the root directory, therefore there is 
 	}
 }
 ```
+## Continuous Integration
 
+Configuration can also be performed with environment variables for dynamic file saving paths in different environments. 
 
-## Configuration Environment Variables
+**NOTE:** *Values in package.json will take precedence over environment variables.*
 
+### Example
+Here is an example of dynamically naming your output file and test report title to match your current branch that one might see in a automated deployment pipeline before running their tests.
+
+```bash
+export BRANCH_NAME=`git symbolic-ref HEAD 2>/dev/null | cut -d"/" -f 3`
+export JEST_HTML_REPORTER_OUTPUT_PATH=/home/username/jest-test-output/test-reports/"$BRANCH_NAME".html
+export JEST_HTML_REPORTER_PAGE_TITLE="$BRANCH_NAME"\ Test\ Report
+```
+
+### Configuration with Environment Variables
 
 | Variable Name | Type | Description | Default
 |--|--|--|--|
