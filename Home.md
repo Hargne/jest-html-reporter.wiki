@@ -1,11 +1,13 @@
 <p align="center">
-  <h1 align="center">jest-html-reporter</h1>
-  <p align="center">
+  <h1>jest-html-reporter</h1>
+  <p>
     A <a href="https://github.com/facebook/jest"><strong>Jest</strong></a> test results processor for generating a summary in HTML.
   </p>
 </p>
 
 <br>
+
+Greetings traveller, stay a while and use the sidebar on the right side to navigate. 
 
 ## Resources
 * [Installation and Usage](installation-and-usage)
