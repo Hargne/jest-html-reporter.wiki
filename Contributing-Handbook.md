@@ -1,7 +1,7 @@
 So you want to contribute to the project? **How lovely!** Here are a few things to keep in mind when working with the project:
 
 ## Linting
-[jshint](https://github.com/jshint/jshint) is used for style management. Make sure that your IDE recognizes the project's linting config before you start developing.
+[ESlint](https://eslint.org/) is used for style management. Make sure that your IDE recognizes the project's eslint config before you start developing.
 
 ## Testing
 This project is using [jest](https://github.com/facebook/jest) for testing and the test specifications should be placed within the _/test_ folder.
