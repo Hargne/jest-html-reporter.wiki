@@ -1,4 +1,4 @@
-## Configuration in package.json
+To configure this plugin, create a file named `jesthtmlreporter.config.json` in the root folder of the project. Please note that all configuration properties are optional.
 
 | Property | Type | Description | Default
 |--|--|--|--|
@@ -6,27 +6,45 @@
 | `outputPath` | `STRING` | The path to where the plugin will output the HTML report. The path must include the filename and end with .html | `"./test-report.html"`
 | `includeFailureMsg` | `BOOLEAN` | If this setting is set to true, this will output the detailed failure message for each failed test. | `false`
 | `styleOverridePath` | `STRING` | The path to a file containing CSS styles that should override the default styling.* | `null`
+| `executionTimeWarningThreshold` | `NUMBER` | The threshold for test execution time (in seconds) in each test suite that will render a warning on the report page. 5 seconds is the default timeout in Jest. | `5`
 
-#### *A Note on styleOverridePath
+#### *A note on styleOverridePath
 The plugin will search for the file from the root directory, therefore there is no need to prepend the string with ./ or ../
 
-### Example configuration (package.json)
+Have a look at the default styling (located within *style/defaultTheme.css*) for a reference of the elements available for styling.
+
+### Example Configuration
+
+```
+{
+	"pageTitle": "Your test suite",
+	"outputPath": "test-report/index.html",
+	"includeFailureMsg": false,
+	"styleOverridePath": "src/teststyle.css",
+	"executionTimeWarningThreshold": 5
+}
+```
+
+#### Alternative configuration with package.json
+Add an entry named *"jest-html-reporter"* to your package.json 
 ```
 {
 	...
 	"jest-html-reporter": {
 		"pageTitle": "Your test suite",
-		"outputPath": "test-report/index.html",
-		"includeFailureMsg": false,
-		"styleOverridePath": "src/teststyle.css"
+		"outputPath": "test-report.html",
+		"includeFailureMsg": true
 	}
 }
 ```
+
+---
+
 ## Continuous Integration
 
-Configuration can also be performed with environment variables for dynamic file saving paths in different environments. 
+Configuration may also be performed with environment variables for dynamic file saving paths in different environments. 
 
-**NOTE:** *Values in package.json will take precedence over environment variables.*
+***NOTE:** jesthtmlreporter.config.json and package.json will take precedence over environment variables.*
 
 ### Example
 Here is an example of dynamically naming your output file and test report title to match your current branch that one might see in a automated deployment pipeline before running their tests.
@@ -37,11 +55,11 @@ export JEST_HTML_REPORTER_OUTPUT_PATH=/home/username/jest-test-output/test-repor
 export JEST_HTML_REPORTER_PAGE_TITLE="$BRANCH_NAME"\ Test\ Report
 ```
 
-### Configuration with Environment Variables
+### Configuration Environment Variables
+The environment variables reflect the properties set in the JSON configuration file. Please see the configuration properties at the top of this page for more information.
 
-| Variable Name | Type | Description | Default
-|--|--|--|--|
-| `JEST_HTML_REPORTER_PAGE_TITLE` | `STRING` | The title of the document. This string will also be outputted on the top of the page. | `"Test Suite"`
-| `JEST_HTML_REPORTER_OUTPUT_PATH` | `STRING` | The path to where the plugin will output the HTML report. The path must include the filename and end with .html | `"./test-report.html"`
-| `JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG` | `BOOLEAN` | If this setting is set to true, this will output the detailed failure message for each failed test. | `false`
-| `JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH` | `STRING` | The path to a file containing CSS styles that should override the default styling. | `null`
+* `JEST_HTML_REPORTER_PAGE_TITLE`
+* `JEST_HTML_REPORTER_OUTPUT_PATH`
+* `JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG`
+* `JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH`
+* `JEST_HTML_REPORTER_EXECUTION_TIME_WARNING_THRESHOLD`
