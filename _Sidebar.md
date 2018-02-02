@@ -6,6 +6,8 @@
 
 [Configuration](configuration)
 
+[Date Format](Date-Format)
+
 [Readme](https://github.com/Hargne/jest-html-reporter/blob/master/README.md)
 
 ### Development
