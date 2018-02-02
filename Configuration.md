@@ -44,7 +44,7 @@ Add an entry named *"jest-html-reporter"* to your package.json
 
 ---
 
-## Continuous Integration
+# Continuous Integration
 
 Configuration may also be performed with environment variables for dynamic file saving paths in different environments. 
 
@@ -59,7 +59,7 @@ export JEST_HTML_REPORTER_OUTPUT_PATH=/home/username/jest-test-output/test-repor
 export JEST_HTML_REPORTER_PAGE_TITLE="$BRANCH_NAME"\ Test\ Report
 ```
 
-### Configuration Environment Variables
+## Configuration Environment Variables
 The environment variables reflect the properties set in the JSON configuration file. Please see the configuration properties at the top of this page for more information.
 
 * `JEST_HTML_REPORTER_PAGE_TITLE`
