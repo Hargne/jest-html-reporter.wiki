@@ -1,15 +1,12 @@
-<p align="center">
-  <h1>jest-html-reporter</h1>
-  <p>
-    A <a href="https://github.com/facebook/jest"><strong>Jest</strong></a> test results processor for generating a summary in HTML.
-  </p>
-</p>
+# jest-html-reporter documentation
 
-<br>
+**Greetings traveller**, stay a while and use the sidebar on the right side to navigate. 🚶 
 
-Greetings traveller, stay a while and use the sidebar on the right side to navigate. 
+## Introduction
 
-***
+This wiki serves as an extension of the README that goes in-depth of the features of this plugin and everything surrounding it. Even though the plugin itself is rather small, it's always great to share information about every aspect of it as far as possible!
+
+If you find that something is missing from the documentation/wiki, feel free to create an issue describing what you think should be added or changed.
 
 ## Plugin Development
 
