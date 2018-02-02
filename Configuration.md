@@ -1,5 +1,7 @@
 To configure this plugin, create a file named `jesthtmlreporter.config.json` in the root folder of the project. Please note that all configuration properties are optional.
 
+### Available Configuration Properties
+
 | Property | Type | Description | Default
 |--|--|--|--|
 | `pageTitle` | `STRING` | The title of the document. This string will also be outputted on the top of the page. | `"Test Suite"`
