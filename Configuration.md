@@ -25,7 +25,9 @@ Have a look at the default styling (located within *style/defaultTheme.css*) for
 	"outputPath": "test-report/index.html",
 	"includeFailureMsg": false,
 	"styleOverridePath": "src/teststyle.css",
-	"executionTimeWarningThreshold": 5
+	"theme": "lightTheme",
+	"executionTimeWarningThreshold": 5,
+	"dateFormat": "yyyy-mm-dd HH:MM:ss"
 }
 ```
 
