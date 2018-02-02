@@ -8,7 +8,7 @@
 
 [Date Format](Date-Format)
 
-[Themes](Themes)
+[Test Report Themes](Test-Report-Themes)
 
 [Readme](https://github.com/Hargne/jest-html-reporter/blob/master/README.md)
 
