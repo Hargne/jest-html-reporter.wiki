@@ -8,14 +8,14 @@ To configure this plugin, create a file named `jesthtmlreporter.config.json` in 
 | `outputPath` | `STRING` | The path to where the plugin will output the HTML report. The path must include the filename and end with .html | `"./test-report.html"`
 | `includeFailureMsg` | `BOOLEAN` | If this setting is set to true, this will output the detailed failure message for each failed test. | `false`
 | `styleOverridePath` | `STRING` | The path to a file containing CSS styles that should override the default styling.* | `null`
-| `theme` | `STRING` | The name of the reporter themes to use when rendering the report. Available themes are located within *style/* | `"defaultTheme"`
+| `theme` | `STRING` | The name of the reporter themes to use when rendering the report. Available themes are found in [Test Report Themes](Test-Report-Themes) | `"defaultTheme"`
 | `executionTimeWarningThreshold` | `NUMBER` | The threshold for test execution time (in seconds) in each test suite that will render a warning on the report page. 5 seconds is the default timeout in Jest. | `5`
 | `dateFormat` | `STRING` | The format in which date/time should be formatted in the test report. Have a look at [this page](https://github.com/Hargne/jest-html-reporter/wiki/Date-Format) for the available date format variables. | `"yyyy-mm-dd HH:MM:ss"`
 
 #### *A note on styleOverridePath
-The plugin will search for the file from the root directory, therefore there is no need to prepend the string with ./ or ../
+The plugin will search for the file from the root directory, therefore there is no need to prepend the string with `./` or `../`
 
-Have a look at the default styling (located within *style/defaultTheme.css*) for a reference of the elements available for styling.
+Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
 
 ### Example Configuration
 
