@@ -1,6 +1,6 @@
 # Installation
 ```shell
-npm install jest-html-reporter
+npm install jest-html-reporter --save-dev
 ```
 
 # Usage
