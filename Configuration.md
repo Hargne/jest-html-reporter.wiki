@@ -32,7 +32,7 @@ Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/b
 ```
 
 #### Alternative configuration with package.json
-Add an entry named *"jest-html-reporter"* to your package.json 
+Add an entry named `"jest-html-reporter"` to your package.json 
 ```
 {
 	...
