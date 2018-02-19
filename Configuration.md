@@ -16,9 +16,7 @@ To configure this plugin, create a file named `jesthtmlreporter.config.json` in 
 | `executionMode` | `STRING` | Defines the execution mode. Avaiable modes are: `reporter`, `testResultsProcessor` | `"testResultsProcessor"`
 
 #### *A note on styleOverridePath
-The plugin will search for the file from the root directory, therefore there is no need to prepend the string with `./` or `../`
-
-Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
+The plugin will search for the file from the root directory, therefore there is no need to prepend the string with `./` or `../`. Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
 
 ### Example Configuration
 
@@ -27,10 +25,7 @@ Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/b
 	"pageTitle": "Your test suite",
 	"outputPath": "test-report/index.html",
 	"includeFailureMsg": false,
-	"styleOverridePath": "src/teststyle.css",
-	"theme": "lightTheme",
-	"executionTimeWarningThreshold": 5,
-	"dateFormat": "yyyy-mm-dd HH:MM:ss"
+	"styleOverridePath": "src/teststyle.css"
 }
 ```
 
@@ -51,9 +46,7 @@ Add an entry named `"jest-html-reporter"` to your package.json
 
 # Continuous Integration
 
-Configuration may also be performed with environment variables for dynamic file saving paths in different environments. 
-
-***NOTE:** jesthtmlreporter.config.json and package.json will take precedence over environment variables.*
+Configuration may also be performed with environment variables for dynamic file saving paths in different environments. ***NOTE:** Environment variables will take precedence over configurations set in jesthtmlreporter.config.json and package.json*
 
 ### Example
 Here is an example of dynamically naming your output file and test report title to match your current branch that one might see in a automated deployment pipeline before running their tests.
