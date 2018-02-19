@@ -18,7 +18,9 @@ You test the project by running `npm run test`. It is worth noting that ESLint w
 ```
 
 ## Pull Requests
-When you are done with your contribution, issue a pull request. The project maintainers will have a look at it as soon as possible!
+When you are done with your contribution, issue a pull request. There is a TravisCI setup that will run checks on each commit to make sure that the tests are looking fab, so please make sure to check that the checks are passing.
+
+The project maintainers will then have a look at your awesome contribution as soon as possible!
 
 ## Have fun 
 🎺 This is the most important thing of all.
