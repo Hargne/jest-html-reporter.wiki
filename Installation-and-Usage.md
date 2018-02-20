@@ -26,7 +26,7 @@ Add the following entry to the Jest config (jest.config.js):
 ```JSON
 "reporters": ["default", "./node_modules/jest-html-reporter"]
 ```
-Please note that you need to add the `"executionMode": "reporter"` configuration within jesthtmlreporter.config.json in order for this to work. Find out more about this at the [configuration section](https://github.com/Hargne/jest-html-reporter/wiki/configuration).
+Please note that you need to add the `"executionMode": "reporter"` configuration within jesthtmlreporter.config.json in order for this to work. Find out more about this in the [configuration section](https://github.com/Hargne/jest-html-reporter/wiki/configuration).
 
 ---
 
