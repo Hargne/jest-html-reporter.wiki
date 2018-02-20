@@ -23,3 +23,5 @@
 [Bugs](https://github.com/Hargne/jest-html-reporter/projects/1)
 
 [Issues](https://github.com/Hargne/jest-html-reporter/issues)
+
+[Changelog](https://github.com/Hargne/jest-html-reporter/releases)
