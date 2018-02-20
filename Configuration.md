@@ -46,7 +46,9 @@ Add an entry named `"jest-html-reporter"` to your package.json
 
 # Continuous Integration
 
-Configuration may also be performed with environment variables for dynamic file saving paths in different environments. ***NOTE:** Environment variables will take precedence over configurations set in jesthtmlreporter.config.json and package.json*
+Configuration may also be performed with environment variables for dynamic file saving paths in different environments.
+
+***NOTE:** Environment variables will take precedence over configurations set in jesthtmlreporter.config.json and package.json*
 
 ### Example
 Here is an example of dynamically naming your output file and test report title to match your current branch that one might see in a automated deployment pipeline before running their tests.
