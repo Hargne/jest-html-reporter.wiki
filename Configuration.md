@@ -1,6 +1,13 @@
-To configure this plugin, create a file named `jesthtmlreporter.config.json` in the root folder of the project. Please note that all configuration properties are optional.
+# Introduction
+The way to configure this plugin depends on how it is invoked by Jest - either it is run as a "custom reporter" using the `reporters`-option, or as a `testResultsProcessor`. The first mentioned method has all its configuration residing in the same file (`jest.config.js`), while the latter requires a separate configuration file. Please refer to the examples below for further information.
 
-### Available Configuration Properties
+### Continuous Integration
+Configuration may also be performed with environment variables for dynamic file saving paths in different environments.
+
+---
+
+# List of Configuration Options
+Please note that all configuration options are optional.
 
 | Property | Type | Description | Default
 |--|--|--|--|
@@ -17,52 +24,11 @@ To configure this plugin, create a file named `jesthtmlreporter.config.json` in 
 | `sort` | `STRING` | Sorts the test results with the given method. Available sorting methods can be found [here](https://github.com/Hargne/jest-html-reporter/wiki/Sorting-Methods). | `"default"`
 | `executionMode` | `STRING` | Defines the execution mode. Avaiable modes are: `reporter`, `testResultsProcessor` | `"testResultsProcessor"`
 
-#### *A note on styleOverridePath
-The plugin will search for the file from the root directory, therefore there is no need to prepend the string with `./` or `../`. Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
+> *The plugin will search for the *styleOverridePath* from the root directory, therefore there is no need to prepend the string with `./` or `../`. Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
 
-### Example Configuration
-
-```
-{
-	"pageTitle": "Your test suite",
-	"outputPath": "test-report/index.html",
-	"includeFailureMsg": false,
-	"styleOverridePath": "src/teststyle.css"
-}
-```
-
-#### Alternative configuration with package.json
-Add an entry named `"jest-html-reporter"` to your package.json 
-```
-{
-	...
-	"jest-html-reporter": {
-		"pageTitle": "Your test suite",
-		"outputPath": "test-report.html",
-		"includeFailureMsg": true
-	}
-}
-```
-
----
-
-# Continuous Integration
-
-Configuration may also be performed with environment variables for dynamic file saving paths in different environments.
-
+## Environment Variables
+The environment variables below reflect the default configuration options. Please refer to the list above for detailed information.
 ***NOTE:** Environment variables will take precedence over configurations set in jesthtmlreporter.config.json and package.json*
-
-### Example
-Here is an example of dynamically naming your output file and test report title to match your current branch that one might see in a automated deployment pipeline before running their tests.
-
-```bash
-export BRANCH_NAME=`git symbolic-ref HEAD 2>/dev/null | cut -d"/" -f 3`
-export JEST_HTML_REPORTER_OUTPUT_PATH=/home/username/jest-test-output/test-reports/"$BRANCH_NAME".html
-export JEST_HTML_REPORTER_PAGE_TITLE="$BRANCH_NAME"\ Test\ Report
-```
-
-## Configuration Environment Variables
-The environment variables reflect the properties set in the JSON configuration file. Please see the configuration properties at the top of this page for more information.
 
 * `JEST_HTML_REPORTER_PAGE_TITLE`
 * `JEST_HTML_REPORTER_OUTPUT_PATH`
@@ -74,4 +40,53 @@ The environment variables reflect the properties set in the JSON configuration f
 * `JEST_HTML_REPORTER_EXECUTION_TIME_WARNING_THRESHOLD`
 * `JEST_HTML_REPORTER_DATE_FORMAT`
 * `JEST_HTML_REPORTER_SORT`
-* `JEST_HTML_REPORTER_EXECUTION_MODE`
+
+---
+
+# Configuration Examples
+
+## As a custom reporter
+Add your configuration to `jest.config.js` in the following manner:
+```JSON
+"reporters": [
+	"default",
+	"./node_modules/jest-html-reporter", {
+		"pageTitle": "Your test suite",
+		"outputPath": "test-report/index.html",
+		"includeFailureMsg": false,
+		"styleOverridePath": "src/teststyle.css"
+	}
+]
+```
+
+## As a testResultProcessor
+When running as a testResultProcessor, the configuration needs to be put in a separate file named `jesthtmlreporter.config.json` placed within the root folder of the project:
+
+```JSON
+{
+	"pageTitle": "Your test suite",
+	"outputPath": "test-report/index.html",
+	"includeFailureMsg": false,
+	"styleOverridePath": "src/teststyle.css"
+}
+```
+
+It is also possible to configure the plugin with `package.json` (although this is not recommended). Add an entry named `"jest-html-reporter"` to your package.json like so:
+```
+{
+	...
+	"jest-html-reporter": {
+		"pageTitle": "Your test suite",
+		"outputPath": "test-report.html",
+		"includeFailureMsg": true
+	}
+}
+```
+
+## With Continuous Integration (Environment Variables)
+Here is an example of dynamically naming your output file and test report title to match your current branch that one might see in a automated deployment pipeline before running their tests.
+
+```bash
+export BRANCH_NAME=`git symbolic-ref HEAD 2>/dev/null | cut -d"/" -f 3`
+export JEST_HTML_REPORTER_OUTPUT_PATH=/home/username/jest-test-output/test-reports/"$BRANCH_NAME".html
+export JEST_HTML_REPORTER_PAGE_TITLE="$BRANCH_NAME"\ Test\ Report
