@@ -30,5 +30,5 @@ More information about this can be found in the [configuration section](https://
 
 ---
 
-# Node Compatibility
+## Node Compatibility
 This plugin is compatible with Node version `^4.8.3`
