@@ -30,13 +30,15 @@ Please note that all configuration options are optional.
 The environment variables below reflect the default configuration options. Please refer to the list above for detailed information.
 ***NOTE:** Environment variables will take precedence over configurations set in jesthtmlreporter.config.json and package.json*
 
-* `JEST_HTML_REPORTER_PAGE_TITLE`
 * `JEST_HTML_REPORTER_OUTPUT_PATH`
-* `JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG`
+* `JEST_HTML_REPORTER_THEME`
 * `JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH`
 * `JEST_HTML_REPORTER_CUSTOM_SCRIPT_PATH`
-* `JEST_HTML_REPORTER_THEME`
+* `JEST_HTML_REPORTER_PAGE_TITLE`
 * `JEST_HTML_REPORTER_LOGO`
+* `JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG`
+* `JEST_HTML_REPORTER_INCLUDE_CONSOLE_LOG`
+* `JEST_HTML_REPORTER_USE_CSS_FILE`
 * `JEST_HTML_REPORTER_EXECUTION_TIME_WARNING_THRESHOLD`
 * `JEST_HTML_REPORTER_DATE_FORMAT`
 * `JEST_HTML_REPORTER_SORT`
