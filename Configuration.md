@@ -2,7 +2,7 @@
 The way to configure this plugin depends on how it is invoked by Jest - either it is run as a "custom reporter" using the `reporters`-option, or as a `testResultsProcessor`. The first mentioned method has all its configuration residing in the same file (`jest.config.js`), while the latter requires a separate configuration file. Please refer to the examples below for further information.
 
 ### Continuous Integration
-The plugin may also be configured using environment variables for dynamic file saving paths in different environments. You can find an example [here](with-continuous-integration-environment-variables)
+The plugin may also be configured using environment variables for dynamic file saving paths in different environments. You can find an example [here](https://github.com/Hargne/jest-html-reporter/wiki/Configuration#with-continuous-integration-environment-variables)
 
 ---
 
