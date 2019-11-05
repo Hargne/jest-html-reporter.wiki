@@ -7,28 +7,98 @@ The plugin may also be configured using environment variables for dynamic file s
 ---
 
 # List of Configuration Options
-All of the following configuration options are optional.
+All of the following configuration options are optional. ***NOTE:** The environment variables will take precedence over configurations set in the configuration files*
 
-***NOTE:** The environment variables will take precedence over configurations set in the configuration files*
+### pageTitle (string)
+`JEST_HTML_REPORTER_PAGE_TITLE`
 
-| Property | Type | Description | Default
-|--|--|--|--|
-| `pageTitle` <br>*Environment variable:<br>`JEST_HTML_REPORTER_PAGE_TITLE`* | `STRING` | The title of the document. This string will also be outputted on the top of the page. | `"Test Suite"`
-| `outputPath` <br>*Environment variable:<br>`JEST_HTML_REPORTER_OUTPUT_PATH`* | `STRING` | The path to where the plugin will output the HTML report. The path must include the filename and end with .html | `"./test-report.html"`
-| `includeFailureMsg` <br>*Environment variable:<br>`JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG`* | `BOOLEAN` | If this setting is set to true, this will output the detailed failure message for each failed test. | `false`
-| `includeConsoleLog` <br>*Environment variable:<br>`JEST_HTML_REPORTER_INCLUDE_CONSOLE_LOG`* | `BOOLEAN` | If set to true, this will output all triggered console logs for each test suite. Note: Jest needs to be run with `--verbose=false` | `false`
-| `styleOverridePath` <br>*Environment variable:<br>`JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH`* | `STRING` | The path to a file containing CSS styles that should override the default styling.* | `null`
-| `useCssFile` <br>*Environment variable:<br>`JEST_HTML_REPORTER_USE_CSS_FILE`* | `BOOLEAN` | If set to true, the CSS styles will link in the current theme's .css file instead of inlining its content on the page | `false`
-| `customScriptPath` <br>*Environment variable:<br>`JEST_HTML_REPORTER_CUSTOM_SCRIPT_PATH`* | `STRING` | Path to a javascript file that should be injected into the test report | `null`
-| `theme` <br>*Environment variable:<br>`JEST_HTML_REPORTER_THEME`* | `STRING` | The name of the reporter themes to use when rendering the report. You can find the available themes in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Test-Report-Themes) | `"defaultTheme"`
-| `logo` <br>*Environment variable:<br>`JEST_HTML_REPORTER_LOGO`* | `STRING` | Path to a logo that will be included in the header of the report | `null`
-| `executionTimeWarningThreshold` <br>*Environment variable:<br>`JEST_HTML_REPORTER_EXECUTION_TIME_WARNING_THRESHOLD`* | `NUMBER` | The threshold for test execution time (in seconds) in each test suite that will render a warning on the report page. 5 seconds is the default timeout in Jest. | `5`
-| `dateFormat` <br>*Environment variable:<br>`JEST_HTML_REPORTER_DATE_FORMAT`* | `STRING` | The format in which date/time should be formatted in the test report. Have a look in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Date-Format) for the available date format variables. | `"yyyy-mm-dd HH:MM:ss"`
-| `sort` <br>*Environment variable:<br>`JEST_HTML_REPORTER_SORT`* | `STRING` | Sorts the test results using the given method. Available sorting methods can be found in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Sorting-Methods). | `"default"`
-| `statusIgnoreFilter` <br>*Environment variable:<br>`JEST_HTML_REPORTER_STATUS_FILTER`* | `STRING` | A comma-separated string of the test result statuses that should be ignored when rendering the report. Available statuses are: `"passed"`, `"pending"`, `"failed"` | `null`
-| `boilerplate` <br>*Environment variable:<br>`JEST_HTML_REPORTER_BOILERPLATE`* | `STRING` | The path to a boilerplate file that should be used to render the body of the test results into. `{jesthtmlreporter-content}` within the boilerplate will be replaced with the test results | `null`
+The title of the document. This string will also be outputted on the top of the page.
 
-> *The plugin will search for the *styleOverridePath* from the root directory, therefore there is no need to prepend the string with `./` or `../`. Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
+**Default:** `"Test Suite"`
+
+### outputPath (string)
+`JEST_HTML_REPORTER_OUTPUT_PATH`
+
+The path to where the plugin will output the HTML report. The path must include the filename and end with .html
+
+**Default:** `"./test-report.html"`
+
+### includeFailureMsg (boolean)
+`JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG`
+
+If this setting is set to true, this will output the detailed failure message for each failed test.
+
+**Default:** `false`
+
+### includeConsoleLog (boolean)
+`JEST_HTML_REPORTER_INCLUDE_CONSOLE_LOG`
+
+If set to true, this will output all triggered console logs for each test suite. Note: Jest needs to be run with `--verbose=false` for this to work.
+
+**Default:** `false`
+
+### styleOverridePath (string)
+`JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH`
+
+The path to a file containing CSS styles that should override the default styling. The plugin will search for the *styleOverridePath* from the root directory, therefore there is no need to prepend the string with `./` or `../`. Have a look at the [defaultTheme](https://github.com/Hargne/jest-html-reporter/blob/master/style/defaultTheme.css)  for a reference of the elements available for styling.
+
+**Default:** `null`
+
+### useCssFile (boolean)
+`JEST_HTML_REPORTER_USE_CSS_FILE`
+
+If set to true, the CSS styles will link in the current theme's .css file instead of inlining its content on the page.
+
+**Default:** `false`
+
+### customScriptPath (string)
+`JEST_HTML_REPORTER_CUSTOM_SCRIPT_PATH`
+
+Path to a javascript file that should be injected into the test report.
+
+**Default:** `null`
+
+### theme (string)
+`JEST_HTML_REPORTER_THEME`
+
+The name of the reporter themes to use when rendering the report. You can find the available themes in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Test-Report-Themes)
+
+**Default:** `"defaultTheme"`
+
+### logo (string)
+`JEST_HTML_REPORTER_LOGO`
+
+Path to a logo that will be included in the header of the report
+
+**Default:** `null`
+
+### executionTimeWarningThreshold (number)
+`JEST_HTML_REPORTER_EXECUTION_TIME_WARNING_THRESHOLD`
+
+The threshold for test execution time (in seconds) in each test suite that will render a warning on the report page. 5 seconds is the default timeout in Jest.
+
+**Default:** `5`
+
+### dateFormat (string)
+`JEST_HTML_REPORTER_DATE_FORMAT`
+The format in which date/time should be formatted in the test report. Have a look in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Date-Format) for the available date format variables.
+
+**Default:** `"yyyy-mm-dd HH:MM:ss"`
+
+### sort | `JEST_HTML_REPORTER_SORT` (string)
+Sorts the test results using the given method. Available sorting methods can be found in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Sorting-Methods).
+
+**Default:** `"default"`
+
+### statusIgnoreFilter | `JEST_HTML_REPORTER_STATUS_FILTER` (string)
+A comma-separated string of the test result statuses that should be ignored when rendering the report. Available statuses are: `"passed"`, `"pending"`, `"failed"`
+
+**Default:** `null`
+
+### boilerplate | `JEST_HTML_REPORTER_BOILERPLATE` (string)
+The path to a boilerplate file that should be used to render the body of the test results into. `{jesthtmlreporter-content}` within the boilerplate will be replaced with the test results
+
+**Default:** `null`
 
 ---
 
