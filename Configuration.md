@@ -85,7 +85,8 @@ The format in which date/time should be formatted in the test report. Have a loo
 
 **Default:** `"yyyy-mm-dd HH:MM:ss"`
 
-### sort | `JEST_HTML_REPORTER_SORT` (string)
+### sort (string)
+`JEST_HTML_REPORTER_SORT`
 Sorts the test results using the given method. Available sorting methods can be found in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Sorting-Methods).
 
 **Default:** `"default"`
