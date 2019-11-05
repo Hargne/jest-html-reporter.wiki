@@ -81,22 +81,28 @@ The threshold for test execution time (in seconds) in each test suite that will 
 
 ### dateFormat (string)
 `JEST_HTML_REPORTER_DATE_FORMAT`
+
 The format in which date/time should be formatted in the test report. Have a look in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Date-Format) for the available date format variables.
 
 **Default:** `"yyyy-mm-dd HH:MM:ss"`
 
 ### sort (string)
 `JEST_HTML_REPORTER_SORT`
+
 Sorts the test results using the given method. Available sorting methods can be found in the [documentation](https://github.com/Hargne/jest-html-reporter/wiki/Sorting-Methods).
 
 **Default:** `"default"`
 
-### statusIgnoreFilter | `JEST_HTML_REPORTER_STATUS_FILTER` (string)
+### statusIgnoreFilter (string)
+`JEST_HTML_REPORTER_STATUS_FILTER`
+
 A comma-separated string of the test result statuses that should be ignored when rendering the report. Available statuses are: `"passed"`, `"pending"`, `"failed"`
 
 **Default:** `null`
 
-### boilerplate | `JEST_HTML_REPORTER_BOILERPLATE` (string)
+### boilerplate (string)
+`JEST_HTML_REPORTER_BOILERPLATE`
+
 The path to a boilerplate file that should be used to render the body of the test results into. `{jesthtmlreporter-content}` within the boilerplate will be replaced with the test results
 
 **Default:** `null`
