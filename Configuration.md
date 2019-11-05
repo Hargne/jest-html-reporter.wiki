@@ -16,7 +16,7 @@ All of the following configuration options are optional.
 | `pageTitle` <br>*Environment variable:<br>`JEST_HTML_REPORTER_PAGE_TITLE`* | `STRING` | The title of the document. This string will also be outputted on the top of the page. | `"Test Suite"`
 | `outputPath` <br>*Environment variable:<br>`JEST_HTML_REPORTER_OUTPUT_PATH`* | `STRING` | The path to where the plugin will output the HTML report. The path must include the filename and end with .html | `"./test-report.html"`
 | `includeFailureMsg` <br>*Environment variable:<br>`JEST_HTML_REPORTER_INCLUDE_FAILURE_MSG`* | `BOOLEAN` | If this setting is set to true, this will output the detailed failure message for each failed test. | `false`
-| `includeConsoleLog` <br>*Environment variable:<br>`JEST_HTML_REPORTER_INCLUDE_CONSOLE_LOG`* | `BOOLEAN` | If set to true, this will output all triggered console logs for each test suite. | `false`
+| `includeConsoleLog` <br>*Environment variable:<br>`JEST_HTML_REPORTER_INCLUDE_CONSOLE_LOG`* | `BOOLEAN` | If set to true, this will output all triggered console logs for each test suite. Note: Jest needs to be run with `--verbose=false` | `false`
 | `styleOverridePath` <br>*Environment variable:<br>`JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH`* | `STRING` | The path to a file containing CSS styles that should override the default styling.* | `null`
 | `useCssFile` <br>*Environment variable:<br>`JEST_HTML_REPORTER_USE_CSS_FILE`* | `BOOLEAN` | If set to true, the CSS styles will link in the current theme's .css file instead of inlining its content on the page | `false`
 | `customScriptPath` <br>*Environment variable:<br>`JEST_HTML_REPORTER_CUSTOM_SCRIPT_PATH`* | `STRING` | Path to a javascript file that should be injected into the test report | `null`
