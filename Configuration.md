@@ -37,6 +37,13 @@ If set to true, this will output all triggered console logs for each test suite.
 
 **Default:** `false`
 
+### includeSuiteFailure (boolean)
+`JEST_HTML_REPORTER_INCLUDE_SUITE_FAILURE`
+
+If this setting is set to true, this will output the detailed failure message for each failed test.
+
+**Default:** `false`
+
 ### styleOverridePath (string)
 `JEST_HTML_REPORTER_STYLE_OVERRIDE_PATH`
 
