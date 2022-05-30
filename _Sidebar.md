@@ -10,8 +10,6 @@
 
 [Sort Test Results](Sorting-Methods)
 
-[Test Report Themes](Test-Report-Themes)
-
 [README](https://github.com/Hargne/jest-html-reporter/blob/master/README.md)
 
 ### Development
