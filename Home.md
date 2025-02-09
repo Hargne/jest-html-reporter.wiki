@@ -1,5 +1,3 @@
-# jest-html-reporter
-
 **Greetings traveller**, stay a while and listen... (oh, and also use the sidebar on the right side to navigate) 🚶 
 
 This wiki serves as an extension of the README that goes in-depth of the features of the *jest-html-reporter* plugin and everything surrounding it. Even though the plugin itself is rather small, it's always great to share information about every aspect of it as far as possible!
